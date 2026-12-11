@@ -1,0 +1,16 @@
+{
+ "choice": "median of the nine SSPs",
+ "k": 0.1417004949141896,
+ "equals_scenario": "SSP4-3.4",
+ "confirmed_by_user": "2026-11-17",
+ "caps_Gt": {
+  "soil_carbon": 1.7004059389702753,
+  "biochar": 0.8502029694851376,
+  "wood_products": 0.5668019796567584,
+  "afforestation": 1.417004949141896,
+  "beccs": 0.708502474570948,
+  "daccs": 0.4251014847425688,
+  "methane_removal": 0.021255074237128437
+ },
+ "note": "Baseline CAPS_AGRICULTURE x k; cost reference scale = half the scaled cap (upstream scenarios._cost). Same caps for both sectors, each sector solved on its own."
+}

@@ -1,0 +1,17 @@
+{
+ "downloaded": "2026-11-16",
+ "source": "IIASA SSP Database V2.0 (legacy), https://ssp.legacy.ece.iiasa.ac.at/legacy-sspdb/dsd?Action=htmlpage&page=60",
+ "citation_rule": "This [...] is based on the SSP database hosted by the IIASA Energy Program at https://tntcat.iiasa.ac.at/SspDb. [Underlying data: Gidden et al. 2019, GMD 12, 1443-1475]",
+ "files": {
+  "cmip6_iam_model_region_mapping.xlsx": {
+   "bytes": 26673,
+   "sha256": "3724fd3e9283fb5e882203a7062a1c788c662f7ec8f0fc6cbbd613094a553ac1",
+   "url": "https://ssp.legacy.ece.iiasa.ac.at/legacy-sspdb/download/cmip6/cmip6_iam_model_region_mapping.xlsx"
+  },
+  "SSP_CMIP6_201811.csv.zip": {
+   "bytes": 1698454,
+   "sha256": "7980b2388030f4419c2da21b01c3440e3edb5aa307d0d782c95951791ddf988f",
+   "url": "https://ssp.legacy.ece.iiasa.ac.at/legacy-sspdb/download/cmip6/SSP_CMIP6_201811.csv.zip"
+  }
+ }
+}

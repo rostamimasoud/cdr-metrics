@@ -1,0 +1,150 @@
+{
+  "repository": "https://github.com/IPCC-WG1/Chapter-7",
+  "commit": "2f948c862dbc158182ba47b863395ec1a4aa7998",
+  "files": [
+    {
+      "path": "data_input/Hodnebrog_et_al_2020_revgeo/hodnebrog20.csv",
+      "file": "hodnebrog20.csv",
+      "git_blob_sha1": "5dfe7f4b189e46602fcb2185fd3713ea5a0dd4db",
+      "sha256": "51e423336ef88ecd469fcea97d8ce80c0d035023a6fae468d021bce4c49604a6",
+      "bytes": 69114,
+      "verified": true
+    },
+    {
+      "path": "data_input/Hodnebrog_et_al_2020_npj/Hodnebrog_et_al_2020_adjustments.csv",
+      "file": "Hodnebrog_et_al_2020_adjustments.csv",
+      "git_blob_sha1": "de15c4272898112745888131b290c82a49818677",
+      "sha256": "382bbdceaec8c70c3d7444a3e412afac0d105dc575bab97d97b27af34754285b",
+      "bytes": 1411,
+      "verified": true
+    },
+    {
+      "path": "data_input/ghg_properties/metrics_supplement.csv",
+      "file": "metrics_supplement.csv",
+      "git_blob_sha1": "2e3fec20aced40f56c5d8e7bd91ad62043bdf80c",
+      "sha256": "538a3cb99b3df08dadd3740a26e26ddbc545e92743e871f624731258b5bcba4b",
+      "bytes": 61514,
+      "verified": true
+    },
+    {
+      "path": "data_output/7sm/metrics_supplement_cleaned.csv",
+      "file": "metrics_supplement_cleaned.csv",
+      "git_blob_sha1": "e86e7e137835bec182c70a45cde50792c4c2d544",
+      "sha256": "584fe16c1ffe454a0db4656857f54176cbf290d55a6775ea4e060ae2f461930c",
+      "bytes": 41599,
+      "verified": true
+    },
+    {
+      "path": "data_input/ghg_properties/metrics_uncertaintyCFC-11.csv",
+      "file": "metrics_uncertaintyCFC-11.csv",
+      "git_blob_sha1": "1d38f7ecdef105a0c135b983adc62cc982fcf990",
+      "sha256": "3192215e7a97da455bcaef1c4ae6e66c7e7d499269ac24063506e63b0637ddb9",
+      "bytes": 443,
+      "verified": true
+    },
+    {
+      "path": "data_input/ghg_properties/metrics_uncertaintyCH4.csv",
+      "file": "metrics_uncertaintyCH4.csv",
+      "git_blob_sha1": "1dfcc3fce2d8c845dcc2727c620abc0b1c4ac897",
+      "sha256": "dc13dbc2ec349987539d9af3b64ac2c47ac34f3c6f40e342a4bb74b9d13ce921",
+      "bytes": 443,
+      "verified": true
+    },
+    {
+      "path": "data_input/ghg_properties/metrics_uncertaintyHFC-134a.csv",
+      "file": "metrics_uncertaintyHFC-134a.csv",
+      "git_blob_sha1": "6206fe2aa0014a76e9c21df7558437647814c8cf",
+      "sha256": "a5df23d35cdfe983bc83f1c7c9ef0ea7a3c51186526e388762e8b479e0f352cd",
+      "bytes": 443,
+      "verified": true
+    },
+    {
+      "path": "data_input/ghg_properties/metrics_uncertaintyHFC-32.csv",
+      "file": "metrics_uncertaintyHFC-32.csv",
+      "git_blob_sha1": "6bb190f42c45cd310308eafb4e1095e5864d1727",
+      "sha256": "3cdff5d6f6b6a0e359894a87a1ebccbb9b88e6c71283bcc2c93f44e5cd48a24d",
+      "bytes": 443,
+      "verified": true
+    },
+    {
+      "path": "data_input/ghg_properties/metrics_uncertaintyN2O.csv",
+      "file": "metrics_uncertaintyN2O.csv",
+      "git_blob_sha1": "0d9f7755080d5da2f7e0e04a4b59f94577784348",
+      "sha256": "437b4ff374feaee6bca20cfac9a40f88494adb4e80ce86bfa6f0d4268a7d3aac",
+      "bytes": 443,
+      "verified": true
+    },
+    {
+      "path": "data_input/ghg_properties/metrics_uncertaintyPFC-14.csv",
+      "file": "metrics_uncertaintyPFC-14.csv",
+      "git_blob_sha1": "796481e5f3e1a804df737404ec01e189a0550802",
+      "sha256": "6c22a8a600a2eb832cc59cee08a8d2bab4e5f5b2c8ad5748e9e45c5b0edd7cd6",
+      "bytes": 443,
+      "verified": true
+    },
+    {
+      "path": "src/ar6/metrics/halogen_generic.py",
+      "file": "halogen_generic.py",
+      "git_blob_sha1": "62fcf7ae5e03e7ec5c66ee3c3d7c5752f2229f70",
+      "sha256": "d43df50416289682072735b9f3f205d9d79a6a20dddb906d1da684753f279320",
+      "bytes": 1950,
+      "verified": true
+    },
+    {
+      "path": "src/ar6/metrics/gasser.py",
+      "file": "gasser.py",
+      "git_blob_sha1": "dac5b3b308e5815216c3ad71db9bd836feb95806",
+      "sha256": "37ea4ab653239aae2263cc38eb488516107ef0cd7e65cc0b0b74f731529a15b9",
+      "bytes": 2440,
+      "verified": true
+    },
+    {
+      "path": "src/ar6/metrics/co2.py",
+      "file": "co2.py",
+      "git_blob_sha1": "a2adef46ddd681623641b8bc9d7fa4549438fe8b",
+      "sha256": "2f00ec4d94ed13d340503241a35c35f99eb889cce026de865779cccba8236adb",
+      "bytes": 2958,
+      "verified": true
+    },
+    {
+      "path": "src/ar6/metrics/ch4.py",
+      "file": "ch4.py",
+      "git_blob_sha1": "67ebb88a46371f772670c4d8e29273a693e83e67",
+      "sha256": "ce2f7fb3df6a9b941b301a941355022c8eef3351d98db7d705c991b39e1f64ab",
+      "bytes": 2554,
+      "verified": true
+    },
+    {
+      "path": "src/ar6/metrics/n2o.py",
+      "file": "n2o.py",
+      "git_blob_sha1": "841a0a52ceb9f433ad601fc2591c1d30bc44d29f",
+      "sha256": "bf11586f3f3b328768c06af2edaa3155d163843f3e55dbb89e37bd9efb2a2be6",
+      "bytes": 3219,
+      "verified": true
+    },
+    {
+      "path": "src/ar6/metrics/constants.py",
+      "file": "constants.py",
+      "git_blob_sha1": "107a48c3a14ef1d13d48c22b8713eb7b5cb83985",
+      "sha256": "76bee7f91c648922a7e802922e325ddae783225d44073035201e16ac11e01ea7",
+      "bytes": 120,
+      "verified": true
+    },
+    {
+      "path": "src/ar6/constants/gases.py",
+      "file": "gases.py",
+      "git_blob_sha1": "4df95e992cbd6ed95181fc2ed1bf4bafd19e54c8",
+      "sha256": "66fe5fa06d283c2e68c88ef23735096a21cea3bb59fc5c96d89a02ce47aa6419",
+      "bytes": 6315,
+      "verified": true
+    },
+    {
+      "path": "notebooks/335_chapter7_generate_metrics.ipynb",
+      "file": "335_chapter7_generate_metrics.ipynb",
+      "git_blob_sha1": "fdc6ccc11d96f7ea6118ffa6c9ec532b862d9b0f",
+      "sha256": "09c8a6f0460e7bfb8bbc86191dac0988c3185ebcd77019d782a42dc04ebdda1e",
+      "bytes": 41355,
+      "verified": true
+    }
+  ]
+}

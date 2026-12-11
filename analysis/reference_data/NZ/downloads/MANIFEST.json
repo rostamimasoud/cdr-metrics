@@ -1,0 +1,48 @@
+{
+ "downloaded": "2026-11-16",
+ "files": {
+  "GHG-Inventory-2026-Time-series-emissions-data-1990-to-2024.xlsx": {
+   "url": "https://environment.govt.nz/assets/publications/GhG-Inventory/GHG-Inventory-2026/GHG-Inventory-2026-Time-series-emissions-data-1990-to-2024.xlsx",
+   "page": "https://environment.govt.nz/publications/new-zealands-greenhouse-gas-inventory-19902024/",
+   "bytes": 1667595,
+   "sha256": "77268c4d994852b956c863c1ad82f9b440e1c94365a5bae7abc4fa75bad9a308",
+   "is_zip": true,
+   "has_macros": false,
+   "sheets": [
+    "All gases",
+    "CO2",
+    "CH4",
+    "N2O",
+    "HFCs",
+    "PFCs",
+    "SF6"
+   ]
+  },
+  "GHG-Inventory-2026-Summary-emissions-data.xlsx": {
+   "url": "https://environment.govt.nz/assets/publications/GhG-Inventory/GHG-Inventory-2026/GHG-Inventory-2026-Summary-emissions-data.xlsx",
+   "page": "https://environment.govt.nz/publications/new-zealands-greenhouse-gas-inventory-19902024/",
+   "bytes": 30768,
+   "sha256": "fb57c38c37a629fef169fc1b7cb58a16e9426b372d74bc8472da5ccadf7ea2a9",
+   "is_zip": true,
+   "has_macros": false,
+   "sheets": [
+    "Emissions by gas",
+    "Emissions by sector"
+   ]
+  },
+  "Emissions-Projections-Dataset-January-2026.xlsx": {
+   "url": "https://environment.govt.nz/assets/Emissions-Projections-Dataset-January-2026.xlsx",
+   "page": "https://environment.govt.nz/what-government-is-doing/areas-of-work/climate-change/emissions-reductions/emissions-reduction-targets/new-zealands-projected-greenhouse-gas-emissions-to-2050/",
+   "bytes": 631035,
+   "sha256": "ee6c6f37813380f184c7900e32e3b6160821f26834938e5a4d608d39d93008cd",
+   "is_zip": true,
+   "has_macros": false,
+   "sheets": [
+    "Notes",
+    "International data",
+    "Domestic data",
+    "ETS projections"
+   ]
+  }
+ }
+}
