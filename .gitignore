@@ -9,3 +9,6 @@ model_correction/results/
 paper/figures/*.pdf
 paper/figures/*.png
 paper/manuscript_LaTeX/
+
+# paper/ (figure and SI-table assembly) is not published
+paper/
