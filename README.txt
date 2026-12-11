@@ -1,8 +1,9 @@
 cdr-metrics
 ===========
 
-Python code for "Metric-robust portfolios of temporary carbon removal for
-agricultural methane and nitrous oxide": the AR6-consistent impulse-response
+Python code for "Offsetting agricultural methane and nitrous oxide with
+temporary carbon removal, regardless of the climate metric": the AR6-consistent
+impulse-response
 model, the compensation-ratio atlas and its factorisation into gas and storage
 factors, least-cost portfolios under three climate metrics, the cost of metric
 ambiguity, deployment timing, multi-basket rules, guaranteed neutrality under
