@@ -1,7 +1,9 @@
 cdr-metrics
 ===========
 
-Python code for "Offsetting agricultural methane and nitrous oxide with
+Authors: Yu Li, Masoud Rostami, Dandan Fan, Yajing Yuan, Bijan Fallah and Li-Yun Fu.
+
+Codes for "Offsetting agricultural methane and nitrous oxide with
 temporary carbon removal, regardless of the climate metric": the AR6-consistent
 impulse-response
 model, the compensation-ratio atlas and its factorisation into gas and storage
